@@ -1,0 +1,26 @@
+# PCB 缺陷检测 - 训练数据配置
+#
+# 使用前请把 PCB-IND 数据集放到 datasets/PCB-IND/ 下，目录结构为：
+#   datasets/PCB-IND/YOLO/images/{train,val,test}/
+#   datasets/PCB-IND/YOLO/labels/{train,val,test}/
+#
+# 数据集来源：PCB-IND（印刷电路板工业缺陷数据集），
+# 也可自行按 YOLO 格式组织自己的数据。
+#
+# 注意：Ultralytics 会按当前工作目录解析相对路径，
+# 因此请在项目根目录下执行训练命令。
+
+path: ./datasets/PCB-IND/YOLO
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: mouse_bite
+  1: missing_copper
+  2: scratch
+  3: spurious_copper
+  4: copper_burr
+  5: stain
+  6: short
+  7: open

@@ -1,0 +1,84 @@
+# ===== 敏感信息：绝对不要提交 =====
+# API 密钥、令牌、凭据
+*.key
+*.pem
+*api*key*
+*apikey*
+*secret*
+*token*.txt
+.env
+.env.*
+config.local.*
+secrets.*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+dist_cpu/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# ===== PyInstaller 打包产物 =====
+*.spec.bak
+_prev_build*/
+_internal/
+*.exe
+*.dll
+*.pyd
+
+# ===== 训练与推理输出 =====
+runs/
+logs/
+output/
+detection/output*/
+*.pt
+*.onnx
+!models/best.onnx
+runs/**/*.pt
+
+# ===== 数据集：过大的主体数据不入库 =====
+datasets/PCB-IND/
+datasets/*.zip
+!datasets/samples/
+!datasets/pcb_data.yaml
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时文件 =====
+_tmp_*
+*.tmp
+*.bak
+*.log
+~$*
